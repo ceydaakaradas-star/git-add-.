@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap'); /* 📐 YENİ: Montserrat Bold'u bağladık */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-color: #0c0c0c;
+  --toxic-green: #a3e635;
+  --water-blue: #60a5fa;
+  --carbon-grey: #9ca3af;
+  --waste-beige: #d6d3d1;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: white;
+  overflow-x: hidden;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* 📐 YENİ: "area-bold" adında bir Tailwind sınıfı oluşturduk ve Montserrat Bold'u bağladık */
+.area-bold {
+  font-family: 'Montserrat', sans-serif; 
+  font-weight: 700;
+}
+
+h1, h2, h3 {
+  font-family: 'Georgia', serif;
+}
+
+.data-number {
+  font-family: 'Impact', 'Arial Narrow', sans-serif;
+  font-weight: 900;
+}
